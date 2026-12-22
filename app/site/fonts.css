@@ -15,10 +15,7 @@
 
 
 
-:root[data-theme='mono-light'],[data-theme='mono-light']{--font-display:'Noto Sans','Noto Sans','Noto Sans','Noto Sans Fallback',serif;--font-body:'Noto Sans','Noto Sans','Noto Sans','Noto Sans Fallback',sans-serif;--font-numbers:'Noto Sans','Noto Sans Fallback',monospace;--font-script:'Noto Sans','Noto Sans',sans-serif}
-:root[data-theme='mono-dark'],[data-theme='mono-dark']{--font-display:'Noto Sans','Noto Sans','Noto Sans','Noto Sans Fallback',serif;--font-body:'Noto Sans','Noto Sans','Noto Sans','Noto Sans Fallback',sans-serif;--font-numbers:'Noto Sans','Noto Sans Fallback',monospace;--font-script:'Noto Sans','Noto Sans',sans-serif}
-:root[data-theme='paper'],[data-theme='paper']{--font-display:'Noto Sans','Noto Sans','Noto Sans','Noto Sans Fallback',serif;--font-body:'Noto Sans','Noto Sans','Noto Sans','Noto Sans Fallback',sans-serif;--font-numbers:'Noto Sans','Noto Sans Fallback',monospace;--font-script:'Noto Sans','Noto Sans',sans-serif}
-:root[data-theme='forest'],[data-theme='forest']{--font-display:'Noto Sans','Noto Sans','Noto Sans','Noto Sans Fallback',serif;--font-body:'Noto Sans','Noto Sans','Noto Sans','Noto Sans Fallback',sans-serif;--font-numbers:'Noto Sans','Noto Sans Fallback',monospace;--font-script:'Noto Sans','Noto Sans',sans-serif}
+:root[data-theme='mono-light'],[data-theme='mono-light'],:root[data-theme='mono-dark'],[data-theme='mono-dark'],:root[data-theme='paper'],[data-theme='paper'],:root[data-theme='forest'],[data-theme='forest'],:root[data-theme='liquid-glass'],[data-theme='liquid-glass']{--font-display:'Noto Sans','Noto Sans','Noto Sans','Noto Sans Fallback',serif;--font-body:'Noto Sans','Noto Sans','Noto Sans','Noto Sans Fallback',sans-serif;--font-numbers:'Noto Sans','Noto Sans Fallback',monospace;--font-script:'Noto Sans','Noto Sans',sans-serif}
 @font-face{font-family:'Noto Sans';src:url('assets/fonts/NotoSansDevanagari-Regular.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0900-097F,U+A8E0-A8FF}
 @font-face{font-family:'Noto Sans';src:url('assets/fonts/NotoSansDevanagari-Bold.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0900-097F,U+A8E0-A8FF}
 @font-face{font-family:'Noto Serif';src:url('assets/fonts/noto-serif-devanagari-devanagari-400-normal.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0900-097F,U+A8E0-A8FF}
