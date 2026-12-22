@@ -1,0 +1,17 @@
+# Congregation Assistant
+
+> Web app for congregations of Jehovah’s Witnesses: Our Christian Life and Ministry (OCLM) meeting scheduler, weekend meeting and public talk schedule, publisher manager with S-21 publisher record cards, monthly field service reports, S-89 assignment slips, duties and attendance. Works in English and Indian languages. Independent; not made by or affiliated with the Watch Tower Bible and Tract Society.
+
+## Main pages
+
+- [Home](https://congregationassistant.com/): what the app does
+- [Features](https://congregationassistant.com/features/): meetings (midweek OCLM and weekend), reports, publishers, assignments, duties
+- [How to use](https://congregationassistant.com/help/): step by step
+- [Pricing](https://congregationassistant.com/pricing/)
+- [Security](https://congregationassistant.com/security/): how congregation data is protected
+- [FAQ](https://congregationassistant.com/faq/)
+- [Open the app](https://congregationassistant.com/app/)
+
+## Territory Assistant
+
+- [Territory Assistant](https://territory.congregationassistant.com/): JW territory manager with the S-13 territory assignment record and digital territory cards. We also turn a congregation boundary KML file into territories (KML file splitter / KML territory maker) and print Territory Map Cards with a QR code to Google Maps, plus a full territory map. Free; voluntary donations only.

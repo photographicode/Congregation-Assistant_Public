@@ -1,0 +1,1 @@
+const suffix=location.pathname.split('/v2/')[1]||'';location.replace("/app/"+suffix+location.search+location.hash);

@@ -1,0 +1,13 @@
+{
+  "initialGzipBytes": 55045,
+  "limit": 204800,
+  "initialFiles": [
+    "index.html",
+    "site.css",
+    "site.js",
+    "fonts.css",
+    "assets/fonts/noto-sans-latin-wght-normal.woff2"
+  ],
+  "jsBytes": 7260,
+  "hash": "a61cd2c67c4038ba520b8f8e0302b4fac8180f0c0287720fd7536dba5381379a"
+}
