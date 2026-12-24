@@ -81,7 +81,7 @@
     {
       "id": "admin",
       "name": "Admin-only",
-      "description": "Administrators keep the records and print the schedules. Publishers do not sign in."
+      "description": "Administrators keep the records and download the schedules. Publishers do not sign in."
     }
   ],
   "flags": {
