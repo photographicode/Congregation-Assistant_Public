@@ -1,1 +1,0 @@
-import{R as t}from"./dialogs-CJ7wKyCU.js";import{b2 as s}from"./index-B6SPEoaW.js";function i(e){const[o,u]=t.useState(e);return t.useEffect(()=>{const r=setTimeout(()=>u(e),s.inputDebounce);return()=>clearTimeout(r)},[e]),e?o:""}export{i as u};
