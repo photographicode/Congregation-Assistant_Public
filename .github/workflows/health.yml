@@ -1,0 +1,18 @@
+# Runs in the public site repository, where GitHub gives free run time. A failed run emails the owner.
+# It loads the live app and times 20 small read-only calls; it holds no secret and reads no records.
+# Source: scripts/public-site/health.yml. health.mjs is a copy of scripts/latency-probe.mjs.
+name: Live site health
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      # One slow moment is not a fault, so it only fails when a second try three minutes later fails too.
+      - run: node health.mjs 20 3000 || { sleep 180; node health.mjs 20 3000; }
