@@ -1,0 +1,1 @@
+const e={"common.close":"بند کریں","polish.done":"مکمل","refine.reportTitle":"میدانی خدمت کی رپورٹ","refine.submit":"رپورٹ جمع کریں","polish.brother":"بھائی","polish.sister":"بہن","language.label":"زبان"};export{e as default};

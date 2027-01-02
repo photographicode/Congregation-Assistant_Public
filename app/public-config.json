@@ -1,0 +1,15 @@
+{
+  "SUPPORT_EMAIL": "support@congregationassistant.com",
+  "PUBLIC_SITE_URL": "https://congregationassistant.com",
+  "APP_URL": "https://congregationassistant.com/app",
+  "domainConfigured": true,
+  "mailConfigured": true,
+  "paymentsEnabled": false,
+  "SECURITY_EMAIL": "security@congregationassistant.com",
+  "BASE_URL": "/app/",
+  "SUPABASE_URL": "https://ejosykrxjvwrhxfnputo.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_-WylxZpXTD06syk3LPGpWg_SfSf5K7C",
+  "SITE_URL": "https://congregationassistant.com",
+  "GITHUB_PAGES_SITE_URL": "https://photographicode.github.io/congregation-assistant/",
+  "GITHUB_PAGES_SOURCE_URL": "https://photographicode.github.io/congregation-assistant/"
+}

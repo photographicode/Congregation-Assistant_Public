@@ -1,0 +1,98 @@
+ನಿಮ್ಮ ಸಭೆಯ ವಾರವನ್ನು ನಿರ್ವಹಿಸಿ
+
+This guide takes a new congregation from the first request to the first published schedule. The setup itself takes about 10 minutes. Adding publishers takes longer the first time. You can stop at any step and continue later.
+
+Request a workspace Try the demo first
+
+Before you begin
+
+- Ask the body of elders who will be the administrator, and get their agreement to use the app.
+- The administrator needs a Gmail address. So does every overseer who will help.
+- Tell the publishers which details you will keep, and get the consent of a parent or guardian for anyone under 18.
+- Is your congregation in Europe or the United Kingdom? Read the privacy policy and write to us before you enter real records.
+
+1. Request the workspace
+
+- Open Request a workspace.
+- Give your name, the congregation’s name and the administrator’s Gmail address. Write a phone number with its country code, for example +91 98765 43210.
+- Send the request. The workspace is set up at once. A few requests need a check by hand; we reply to those within two working days.
+- Open the welcome email in the administrator’s inbox. If it has not come within 15 minutes, look in Spam, then use the Contact page.
+
+2. Sign in
+
+- Open the app and choose Continue with Google.
+- Pick the administrator’s Gmail address. There is no separate password, and we never send one by email.
+- If the app says that you have no access, you picked another Google account. Sign out and pick the right one.
+
+3. Congregation basics
+
+On Today, choose Open setup guide and go through its steps.
+
+- Country code: two letters such as IN, or a dialling code such as +91. The app adds it to phone numbers that are typed without one.
+- Time zone, language, and the day and time of each meeting.
+- How schedules are shared: on the phone, on paper, or both.
+
+4. Groups and publishers
+
+- Create the service groups first, so that each person can be put in a group.
+- Open Import people to add everyone at once. Paste rows from a spreadsheet or upload a file. Use these column titles: Name, Brother or sister, Group, Phone, Email, Address.
+- Check each row before you save it. A row with a problem says what is wrong.
+- Or open Publishers and choose Add publisher to add one person at a time.
+- Or choose Copy form link on Publishers and send the link. Each publisher fills in their own details, and the answers wait for you on Approvals.
+- Link each family: open a publisher and, under Emergency contact, choose the household head. The whole family then uses the one emergency contact on the head’s record.
+
+The email on a publisher’s record is the Gmail address they sign in with. A family can share one address. Whoever signs in with it sees the assignments of the whole family and can send each person’s report.
+
+5. Give overseers their roles
+
+- Open Access & roles.
+- Enter the overseer’s Gmail address, choose the role and choose Approve account.
+- The overseer signs in with Google and sees only the pages of that role.
+
+Publishers need no role. Have a second administrator, so that the congregation is never locked out when one person is away.
+
+6. The first midweek schedule
+
+- Open Midweek and choose the week. The parts for the week appear by themselves.
+- On People and qualifications, check who can be given which part.
+- Choose a person for each part, or choose Auto-assign unfilled parts and check every choice.
+- Choose Save draft. Only those who prepare the schedule see a draft.
+- Choose Publish midweek. Publishers now see the week with their own assignments marked.
+
+Weekend works in the same way: the speaker, the chairman, the conductor and the reader, then Publish weekend.
+
+7. The first monthly reports
+
+- Open Report links and create a link for each group.
+- Send each link to its group overseer. Publishers pick their name and send the report from any phone, without signing in.
+- Open Monthly reports to see who has not reported, and to enter a report that came on paper.
+
+Keep a report link private. If it reaches the wrong person, make a new one; the old link stops working at once.
+
+8. Put the app on the phone
+
+Open Install for the steps on Android, iPhone and computers.
+
+9. Keep a backup
+
+Open Privacy & backup, write down a recovery phrase of four or more unrelated words, and choose Download encrypted backup. Without the phrase nobody can open the file, not even we. Keep the phrase apart from the file.
+
+Every month
+
+- Send the report links, then remind those who have not reported.
+- Enter attendance, and check the S-1 summary.
+- Plan and publish the coming weeks. On a computer, the bulk table shows a whole month.
+- Download the forms you need. Open each one and check it before you share it.
+- Look at Approvals on Today.
+
+If you are a publisher
+
+Ask your administrator to save your Gmail address on your record. Then sign in with it to send your report and to see your assignments.
+
+Help and feedback
+
+In Settings, open Help & install and use the feedback form. It tells us your congregation, and we answer by email. You can also write to support@congregationassistant.com. Never send a password or a publisher’s private records.
+
+Download this guide
+
+

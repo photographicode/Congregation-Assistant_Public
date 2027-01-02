@@ -1,0 +1,1 @@
+const e={"common.close":"બંધ કરો","polish.done":"પૂર્ણ થયું","refine.reportTitle":"ક્ષેત્રસેવા અહેવાલ","refine.submit":"અહેવાલ મોકલો","polish.brother":"ભાઈ","polish.sister":"બહેન","language.label":"ભાષા"};export{e as default};

@@ -1,0 +1,1 @@
+const e={"common.close":"বন্ধ করুন","polish.done":"সম্পন্ন","refine.reportTitle":"ক্ষেত্র পরিচর্যার রিপোর্ট","refine.submit":"রিপোর্ট জমা দিন","polish.brother":"ভাই","polish.sister":"বোন","language.label":"ভাষা"};export{e as default};
